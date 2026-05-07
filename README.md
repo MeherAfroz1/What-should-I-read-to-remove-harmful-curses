@@ -1,0 +1,1 @@
+# What-should-I-read-to-remove-harmful-curses
